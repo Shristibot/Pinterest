@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+        .top{
+            min-height:60vh;
+            width:100%;
+            background-color: rgb(151, 50, 246);
+            text-align:center;
+            color:white;
+            font-family:Arial, Helvetica, sans-serif;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+        }
+        .content1{
+            max-width:600px;
+        }
+        .fa-lightbulb{
+            font-size:3rem;
+            margin-bottom:15px;
+        }
+        h1{
+            font-size:2.5rem;
+            margin-bottom: 10px;
+        }
+        .top span{
+            font-size: 1.1rem;
+            line-height:1.5;
+            display:block;
+        }
+
+        @media (max-width: 480px) {
+            h1 {
+                font-size: 1.6rem;
+            }
+
+            .fa-lightbulb {
+                font-size: 2rem;
+            }
+
+            .top span {
+                font-size: 0.95rem;
+            }
+        }
+        @media (min-width:481px) and (max-width: 767px) {
+            h1 {
+                font-size: 2rem;
+            }
+
+            .fa-lightbulb {
+                font-size: 2.5rem;
+            }
+
+            .top span {
+                font-size: 1rem;
+            }
+        }
+
+        @media (min-width:768px) and (max-width:1024px){
+            .top{
+                min-height:65vh;
+            }
+            .fa-lightbulb{
+                font-size:2.8rem;
+            }
+            h1{
+                font-size:2.3rem;
+            }
+            .top span{
+                font-size:1.1rem;
+            }
+        }
+
+        @media (min-width:1025px) and (max-width:1280px){
+            .top{
+                min-height:70vh;
+            }
+            .fa-lightbulb{
+                font-size:3.1rem;
+            }
+            h1{
+                font-size:2.7rem;
+            }
+            .top span{
+                font-size:1.2rem;
+            }
+        }
+
+        @media (min-width:1281px) and (max-width:1440px){
+            .top {
+                min-height: 70vh;
+            }
+            .fa-lightbulb {
+                font-size: 3.4rem;
+            }
+            h1 {
+                font-size: 3rem;
+            }
+            .top span {
+                font-size: 1.25rem;
+            }
+        }
+        
+        @media (min-width:1441px){
+            .top {
+                min-height: 70vh;
+            }
+            .fa-lightbulb {
+                font-size: 3.8rem;
+            }
+            h1 {
+                font-size: 3.4rem;
+            }
+            .top span {
+                font-size: 1.35rem;
+            }
+        }
+
+    .middle {
+        padding: 60px 20px;
+        background-color: #f5f5f5;
+    }
+
+    .content2 {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        gap: 25px;
+        max-width: 1200px;
+        margin: auto;
+    }
+
+    .content2 div {
+        background: #fff;
+        border-radius: 16px;
+        overflow: hidden;
+        cursor: pointer;
+        box-shadow: 0 10px 25px rgba(10, 10, 10, 0.08);
+        transition: transform 0.4s ease, box-shadow 0.4s ease;
+    }
+
+    .content2 img {
+        width: 100%;
+        height: 280px;
+        object-fit: cover;
+        display: block;
+    }
+
+    .content2 h4 {
+        padding: 16px;
+        font-size: 1.2rem;
+        text-align: center;
+    }
+
+    .content2 div:hover {
+        transform: translateY(-20px);
+        box-shadow: 0 20px 45px rgba(0,0,0,0.25);
+    }
+
+    .lower {
+        max-width: 1400px;
+        margin: auto;
+        padding: 40px 20px;
+        background-color: #fff;
+    }
+
+
+    .lower #logo{
+        display:flex;
+        align-items:center;
+        gap:12px;
+        margin-bottom:30px;
+    }
+
+    .lower #logo i {
+        font-size: 1.8rem;
+        color: rgb(151, 50, 246);
+    }
+
+    .lower #logo h2 {
+        font-size: 1.8rem;
+    }
+
+    .lower #images{
+        column-count: 5;
+        column-gap: 16px;
+    }
+    .lower #images img{
+        width: 100%;
+        border-radius: 12px;
+        margin-bottom: 15px;
+        break-inside: avoid;
+        transition: transform 0.3s ease;
+    }
+    .lower #images img:hover {
+        transform: scale(1.03);
+    }
+
+    @media (max-width: 480px) {
+        .lower #logo h2 {
+            font-size: 1.4rem;
+        }
+
+        .lower #images {
+            column-count: 1;
+        }
+    }
+
+    @media (min-width: 481px) and (max-width: 767px) {
+        .lower #logo h2{
+            font-size:1.5rem;
+        }
+        .lower #images {
+            column-count: 2;
+        }
+    }
+
+    @media (min-width: 768px) and (max-width: 1024px) {
+        .lower #images {
+            column-count: 3;
+        }
+    }
+
+    @media (min-width: 1025px) and (max-width: 1280px) {
+        .lower #images {
+            column-count: 4;
+        }
+    }
+    @media (min-width: 1281px) and (max-width: 1440px) {
+        .lower #images {
+            column-count: 5;
+        }
+    }
+    @media (min-width: 1441px) {
+        .lower #images {
+            column-count: 6;
+        }
+    }
+
+
+    .top {
+        position: relative;
+        overflow: hidden;
+    }
+
+    .slider {
+        position: absolute;
+        inset: 0;
+        z-index: 0;
+    }
+
+
+    .slider img {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        opacity: 0;
+        transition: opacity 1.2s ease-in-out;
+    }
+
+
+    .slider img.active {
+        opacity: 1;
+    }
+
+
+    .content1 {
+        position: relative;
+        z-index: 2;
+    }   
+
+    .top::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: rgba(0,0,0,0.35);
+        z-index: 1;
+    }
+
+
+    </style>
+</head>
+<body>
+    <div class="top">
+        <div class="slider">
+            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30" class="active">
+            <img src="https://i.pinimg.com/736x/88/c1/8e/88c18e69dae809349990f3f0540e2e4f.jpg">
+            <img src="https://images.unsplash.com/photo-1512436991641-6745cdb1723f">
+        </div>
+        <div class="content1">
+            <i class="fa-solid fa-lightbulb"></i>
+            <h1>Explore Inspiration</h1>
+            <span>Discover trending ideas and AI-powered collections</span>
+        </div>
+    </div>
+    <div class="middle">
+        <div class="content2">
+            <div id="card1">
+                <img src="https://hips.hearstapps.com/hmg-prod/images/naomi-campbell-walks-the-runway-during-the-kenneth-ize-show-news-photo-1594416814.jpg?crop=1xw:0.99989xh;center,top" alt="img1">
+                <h4>Summer Special</h4>
+            </div>
+            <div id="card2">
+                <img src="https://aromamatcha.fr/cdn/shop/files/TasseMatchaPeche-AromaMatcha-themachamatchae.jpg?v=1728571434&width=1445" alt="img2">
+                <h4>Good mood</h4>
+            </div>
+            <div id="card3">
+                <img src="https://www.homesake.in/cdn/shop/files/IH0E062.jpg?v=1755861768&width=416" alt="img3">
+                <h4>Home Decor</h4>
+            </div>
+            <div id="card4">
+                <img src="https://indoreinstitute.com/wp-content/uploads/2020/09/Future-of-Tech-in-the-Work-Environment.jpg" alt="img4">
+                <h4>Tech</h4>
+            </div>
+        </div>
+    </div>
+    <div class="lower">
+        <div id="logo">
+            <i class="fa-solid fa-wand-sparkles"></i>
+            <h2>Trending</h2>
+        </div>
+        <div id="images">
+            <img src="https://i.pinimg.com/736x/3f/1c/a5/3f1ca530d9d6efe6062107fab50905db.jpg" alt="ph2">
+            <img src="https://i.pinimg.com/736x/7b/ed/3b/7bed3ba73c9e529f4d133492f1561fcf.jpg" alt="ph3">
+            <img src="https://i.pinimg.com/1200x/c0/7f/d5/c07fd509ed6a0e23950d24360fb54daa.jpg" alt="ph4">
+            <img src="https://i.pinimg.com/736x/11/96/0b/11960be74740261eef38d046c749df51.jpg" alt="ph5">
+            <img src="https://i.pinimg.com/736x/4c/07/67/4c07678f707bbeda9fd24c7eef6f6d64.jpg" alt="ph6">
+            <img src="https://i.pinimg.com/736x/11/18/4f/11184fd4b49647cc764361ac37a28508.jpg" alt="ph7">
+            <img src="https://i.pinimg.com/736x/25/06/c9/2506c909c706c6fcbaaf686aafc5032e.jpg" alt="ph8">
+            <img src="https://i.pinimg.com/736x/12/7c/68/127c68b261cb0a5d66a76617ac8796e3.jpg" alt="ph8">
+            <img src="https://i.pinimg.com/736x/52/12/67/521267cb9feb0645f2f9134b5de5c740.jpg" alt="ph8">
+            <img src="https://i.pinimg.com/1200x/1a/54/57/1a54576cc0c32c6f0d9d3ca2937da87c.jpg" alt="ph9">
+            <img src="https://i.pinimg.com/1200x/7e/05/b6/7e05b6f887404f89a7d6e05c6a1e8e22.jpg" alt="ph10">
+            <img src="https://i.pinimg.com/736x/5c/4d/17/5c4d1790af0b49cbf0803930d02fce37.jpg" alt="ph11">
+            <img src="https://i.pinimg.com/736x/6d/42/35/6d4235228de792d7434361198a4dfec3.jpg" alt="ph12">
+            <img src="https://i.pinimg.com/1200x/8e/d8/ab/8ed8aba6a2f7e8c2a5a9ddef6eb6039e.jpg" alt="ph13">
+        </div>
+    </div>
+
+    <script>
+    const slides = document.querySelectorAll(".slider img");
+    let index = 0;
+
+    setInterval(() => {
+        slides[index].classList.remove("active");
+        index = (index + 1) % slides.length;
+        slides[index].classList.add("active");
+    }, 3500); 
+
+
+</script>
+</body>
+</html>

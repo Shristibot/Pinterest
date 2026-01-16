@@ -1,0 +1,334 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.main {
+    width: 100%;
+    height: 6vh;
+    background-color: white;
+    /* position: sticky;
+    z-index: 10000;
+    top: 0; */
+
+}
+
+.nav {
+    width: 100%;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    gap: 80px;
+    padding: 20px;
+    margin-top: 10px;
+}
+
+.fa-pinterest {
+    color: red;
+    font-size: 30px;
+}
+
+/* .fa-pinterest:hover {
+    cursor: pointer;
+    border: 1px solid blue;
+    border-radius: 5px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+} */
+
+.nav-left {
+    position: relative;
+    cursor: pointer;
+    display:flex;
+}
+
+/* .nav-left .home {
+    position: absolute;
+    visibility: hidden;
+    background-color: black;
+    color: white;
+} */
+
+/* .nav-left:hover .home {
+    visibility: visible;
+    padding: 6px;
+    border-radius: 5px;
+} */
+
+.nav-left span{
+    font-size:25px;
+    color:red;
+
+}
+
+.nav .nav-items {
+    width: 75%;
+    display: flex;
+    gap: 5px;
+    align-items: center;
+    border: 1px solid transparent;
+    border-radius: 10px;
+    background-color: rgb(240, 236, 236);
+    box-sizing: border-box;
+    padding: 10px 25px;
+}
+
+.nav-items input {
+    font-size: 17px;
+    width: 100%;
+    border: none;
+    background-color: rgb(240, 236, 236);
+}
+
+.nav-items input:focus {
+    outline: none;
+}
+
+.nav-items i {
+    color: rgb(163, 163, 163);
+}
+
+.nav-right {
+    position: relative;
+    margin-top:9px;
+}
+
+.nav-right .text {
+    visibility: hidden;
+    position: absolute;
+    padding: 6px;
+    background-color: black;
+    color: white;
+    border-radius: 5px;
+    top: 50px;
+    left: 2px;
+}
+
+
+.nav-right:hover .text {
+    visibility: visible;
+}
+
+.nav-right span {
+    font-size: 14px;
+}
+
+.profile-picture img {
+    border: 1px solid black;
+    border-radius: 50%;
+    height: 45px;
+    width: 45px;
+}
+
+/* .profile-picture:hover {
+    cursor: pointer;
+    background-color: rgb(240, 236, 236);
+    border-radius: 5px;
+    padding: 3px;
+} */
+
+/* .nav-right i{
+    color:black;
+    font-size:30px;
+}
+.fa-angle-down{
+    font-size:20px;
+} */
+.content {
+    display: grid;
+    grid-template-columns: 200px auto;
+    margin-top: 55px;
+}
+
+.left-icons {
+    display: flex;
+    flex-direction: column;
+    gap: 37px;
+    /* margin-top: 14px; */
+    font-size: 24px;
+    padding-left: 20px;
+}
+
+.fa-house {
+    color: black;
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+
+.fa-house:hover {
+    cursor: pointer;
+    border: 1px solid transparent;
+    background-color: rgb(212, 209, 209);
+    border-radius: 5px;
+}
+
+.fa-compass {
+    color: black;
+}
+
+.fa-compass:hover {
+    cursor: pointer;
+    border: 1px solid transparent;
+    background-color: rgb(212, 209, 209);
+    border-radius: 5px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+
+.fa-buromobelexperte {
+    color: black;
+}
+
+.fa-buromobelexperte:hover {
+    cursor: pointer;
+    border: 1px solid transparent;
+    background-color: rgb(212, 209, 209);
+    border-radius: 5px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+
+.fa-square-plus {
+    color: black;
+}
+
+.fa-square-plus:hover {
+    cursor: pointer;
+    border: 1px solid transparent;
+    background-color: rgb(212, 209, 209);
+    border-radius: 5px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+
+.fa-bell {
+    color: black;
+}
+
+.fa-bell:hover {
+    cursor: pointer;
+    border: 1px solid transparent;
+    background-color: rgb(212, 209, 209);
+    border-radius: 5px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+
+.fa-message {
+    color: black;
+}
+
+.fa-message:hover {
+    cursor: pointer;
+    border: 1px solid transparent;
+    background-color: rgb(212, 209, 209);
+    border-radius: 5px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+
+.feed {
+    column-count: 6;
+    column-gap: 15px;
+    margin-right: 20px;
+}
+
+.feed img {
+    width: 100%;
+    border-radius: 12px;
+    margin-bottom: 15px;
+    break-inside: avoid;
+}
+
+.left-icons .icons {
+    visibility: hidden;
+    background-color: black;
+    color: white;
+}
+
+.left-icons:hover .icons {
+    visibility: visible;
+    padding: 6px;
+    border-radius: 5px;
+    margin-left: 30px;
+}
+
+.left-icons span {
+    font-size: 14px;
+}
+
+/* @media (max-width:767px) {
+    .nav {
+        width: 100%;
+        height: 60px;
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        padding: 15px;
+        position: sticky;
+        margin-top: 9px;
+    }
+
+    .nav .nav-items {
+        width: 90%;
+        display: flex;
+        gap: 5px;
+        align-items: center;
+        border: 1px solid transparent;
+        border-radius: 10px;
+        background-color: rgb(240, 236, 236);
+        box-sizing: border-box;
+        padding: 8px 20px;
+    }
+
+    .nav-left span {
+        font-size: 10px;
+    }
+
+    .fa-pinterest {
+        color: red;
+        font-size: 22px;
+    }
+
+    .content {
+        display: grid;
+        grid-template-columns: 60px auto;
+        margin-top: 23px;
+        margin-right: 7px;
+    }
+
+    .feed {
+        column-count: 2;
+        column-gap: 15px;
+    }
+
+    .left-icons {
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+        margin-top: 10px;
+        font-size: 18px;
+        padding-left: 15px;
+        padding-right: 10px;
+    }
+} */
+
+@media (min-width:480px) and (max-width:767px){
+    .feed {
+        column-count: 2;
+        column-gap: 15px;
+    }
+}
+@media (min-width:768px) and (max-width:1024px){
+    .feed {
+        column-count: 3;
+        column-gap: 15px;
+    }
+}
+@media (min-width:1025px) and (max-width:1440px){
+    .feed {
+        column-count: 4;
+        column-gap: 15px;
+    }
+}

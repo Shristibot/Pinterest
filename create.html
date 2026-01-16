@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Create Pin</title>
+  <style>
+    * {
+        box-sizing: border-box;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+
+    body {
+        background: #f7f7f7;
+        margin: 0;
+        padding: 40px;
+        color: #111;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    h1 {
+        margin-bottom: 4px;
+        width: 100%;
+        max-width: 1000px;
+    }
+
+    .subtitle {
+        color: #666;
+        margin-bottom: 30px;
+        width: 100%;
+        max-width: 1000px;
+    }
+
+    .card {
+        background: #fff;
+        border-radius: 14px;
+        padding: 30px;
+        display: grid;
+        grid-template-columns: 1.1fr 1fr;
+        gap: 30px;
+        max-width: 1000px;
+        width: 100%;
+        box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    }
+
+    .upload-box {
+        border: 2px dashed #d6d6d6;
+        border-radius: 12px;
+        height: 380px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        color: #888;
+    }
+
+    .upload-actions {
+        display: flex;
+        gap: 12px;
+        margin-bottom: 20px;
+    }
+
+    .btn {
+        padding: 10px 16px;
+        border-radius: 8px;
+        border: none;
+        cursor: pointer;
+        font-weight: 500;
+    }
+
+    .btn-dark {
+        background: #111;
+        color: #fff;
+    }
+
+    .btn-light {
+        background: #f1f1f1;
+    }
+
+    .form-group {
+        margin-bottom: 18px;
+    }
+
+    label {
+        display: block;
+        font-weight: 500;
+        margin-bottom: 6px;
+    }
+
+    input, textarea, select {
+        width: 100%;
+        padding: 12px;
+        border-radius: 8px;
+        border: 1px solid #ddd;
+        font-size: 14px;
+    }
+
+    textarea {
+        resize: vertical;
+        min-height: 90px;
+    }
+
+    .publish {
+        margin-top: 25px;
+        width: 100%;
+        padding: 14px;
+        border-radius: 10px;
+        border: none;
+        font-size: 16px;
+        font-weight: 600;
+        color: #fff;
+        background: linear-gradient(90deg, #8e2de2, #ff416c);
+        cursor: pointer;
+    }
+
+    @media (max-width: 900px) {
+        .card {
+            grid-template-columns: 1fr;
+        }
+
+        .upload-box {
+            height: 300px;
+        }
+    }
+
+    @media (max-width: 600px) {
+        body {
+            padding: 20px;
+        }
+
+        h1, .subtitle {
+            text-align: center;
+        }
+
+    .upload-actions {
+        flex-direction: column;
+    }
+
+    .btn {
+        width: 100%;
+    }
+
+    .upload-box {
+        height: 240px;
+    }
+
+    .card {
+        padding: 20px;
+    }
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Create Pin</h1>
+  <p class="subtitle">Share your inspiration with the world</p>
+
+  <div class="card">
+    <div>
+      <div class="upload-actions">
+        <button class="btn btn-dark">Upload</button>
+        <button class="btn btn-light">From URL</button>
+      </div>
+
+      <div class="upload-box">
+        <div style="font-size:32px;">⬆️</div>
+        <p><strong>Click to upload</strong></p>
+        <small>SVG, PNG, JPG or GIF (max. 20MB)</small>
+      </div>
+    </div>
+    <div>
+      <div class="form-group">
+        <label>Title *</label>
+        <input type="text" placeholder="Add your title" />
+      </div>
+
+      <div class="form-group">
+        <label>Description</label>
+        <textarea placeholder="Tell everyone what your Pin is about"></textarea>
+      </div>
+
+      <div class="form-group">
+        <label>Category</label>
+        <select>
+          <option>Select a category</option>
+          <option value="Tech">Tech</option>
+          <option value="Nature">Nature</option>
+          <option value="Blog">Blog</option>
+          <option value="Food">Food</option>
+          <option value="Fashion">Fashion</option>
+          <option value="Interior">Interior</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label>Board</label>
+        <select>
+          <option>Select a board</option>
+          <option value="Travel insipration">Travel Inspiration</option>
+          <option value="Home Decor">Home Decor</option>
+          <option value="Healthy Recepies">Healthy Recepies</option>
+          <option value="Food">Food</option>
+          <option value="Style">Style Ideas</option>
+          <option value="Interior">Interior</option>
+          <option value="new">+ Create New Board</option>
+        </select>
+      </div>
+
+      <button class="publish">Publish Pin</button>
+    </div>
+
+  </div>
+
+</body>
+</html>
